@@ -33,10 +33,10 @@
 
 ```shell
 # 下载最新版本
-go get -u github.com/getcharzp/onnxruntime_purego
+go get github.com/getcharzp/onnxruntime_purego
 
-# 针对 onnxruntime 1.28 下载特定版本 purego
-go get -u github.com/getcharzp/onnxruntime_purego@v1.28.0
+# 针对 onnxruntime 1.28 指定 onnxruntime_purego 的版本
+go get github.com/getcharzp/onnxruntime_purego@v1.28.0
 ```
 
 ## 快速开始

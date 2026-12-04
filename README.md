@@ -34,10 +34,10 @@ For older releases, see the [version mapping table](./docs/version-mapping.md).
 
 ```shell
 # Download the latest version
-go get -u github.com/getcharzp/onnxruntime_purego
+go get github.com/getcharzp/onnxruntime_purego
 
 # Download the specific release for onnxruntime 1.28
-go get -u github.com/getcharzp/onnxruntime_purego@v1.28.0
+go get github.com/getcharzp/onnxruntime_purego@v1.28.0
 ```
 
 ## Quick Start
